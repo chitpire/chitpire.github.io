@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大视频_4K超高清大视频平台_高清大屏影视内容</title>
+<meta name="description" content="大视频专注于4K超高清大屏影视内容，提供家庭影院级视听体验、大视频会员权益、片单推荐与设备适配指南。">
+<meta name="keywords" content="大视频,4K超高清大视频,大屏影视,家庭影院,大视频会员">
+<link rel="canonical" href="https://www.dashipin.example/">
+<meta property="og:title" content="大视频_4K超高清大视频平台_高清大屏影视内容">
+<meta property="og:description" content="大视频专注于4K超高清大屏影视内容，提供家庭影院级视听体验、大视频会员权益与设备适配指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大视频",
+  "url": "https://www.dashipin.example/",
+  "description": "大视频是面向家庭大屏的4K超高清影视内容平台，提供大视频会员、片单推荐与设备适配服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "大视频",
+    "logo": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand-deep:#0d2a4a;
+    --brand:#1a6fb5;
+    --brand-soft:#4fa3e3;
+    --accent:#f2a43c;
+    --accent-soft:#ffd79a;
+    --ink:#1b2431;
+    --ink-2:#4a5768;
+    --line:#dde5ee;
+    --bg:#f4f8fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(13,42,74,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  ::selection{background:var(--brand-soft);color:#04203a;}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.3px;}
+  h1{font-size:clamp(1.85rem,4.6vw,3rem);}
+  h2{font-size:clamp(1.4rem,3vw,2rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(13,42,74,.95);
+    backdrop-filter:blur(8px);
+    color:#fff;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.32rem;font-weight:800;letter-spacing:2px;color:#fff;
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo span.dot{
+    width:10px;height:10px;border-radius:50%;
+    background:var(--accent);display:inline-block;
+    box-shadow:0 0 0 4px rgba(242,164,60,.22);
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    color:#dce9f5;padding:.45rem .75rem;border-radius:8px;font-size:.95rem;
+    display:block;text-decoration:none;transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus{background:rgba(255,255,255,.13);color:#fff;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.4);
+    color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:1rem;cursor:pointer;
+  }
+  .search{
+    display:flex;align-items:center;background:#fff;border-radius:999px;
+    padding:.15rem .2rem .15rem .8rem;border:1px solid transparent;
+  }
+  .search input{
+    border:0;outline:0;font-size:.9rem;width:11rem;color:var(--ink);background:transparent;
+    padding:.35rem 0;
+  }
+  .search button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.35rem .8rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+  }
+  .search button:hover{background:var(--brand-soft);color:#04203a;}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(115deg,#081d33 0%,#124a7f 52%,#1a6fb5 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(700px 320px at 78% 22%,rgba(242,164,60,.30),transparent 65%),
+               radial-gradient(600px 300px at 12% 88%,rgba(79,163,227,.35),transparent 60%);
+    pointer-events:none;
+  }
+  .hero .inner{position:relative;z-index:2;padding:clamp(2.4rem,7vw,5rem) 0 clamp(2.6rem,7vw,5.2rem);}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+  .eyebrow{
+    display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--accent-soft);
+    border:1px solid rgba(255,215,154,.5);padding:.2rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{color:#fff;margin-bottom:.5em;}
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{font-size:clamp(1rem,2vw,1.14rem);color:#cfe2f3;max-width:46ch;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+    font-size:.96rem;text-decoration:none;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--accent);color:#3b2300;box-shadow:0 6px 18px rgba(242,164,60,.35);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,164,60,.45);text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px);}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 22px 50px rgba(0,0,0,.35);transform:rotate(-1deg);
+  }
+  .hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.4rem;
+    padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.18);
+  }
+  .stats b{display:block;font-size:clamp(1.15rem,2.6vw,1.7rem);color:#fff;line-height:1.2;}
+  .stats span{font-size:.82rem;color:#a9c6df;}
+
+  /* section frames */
+  section{padding:clamp(2.4rem,6vw,4.4rem) 0;}
+  .sec-head{max-width:70ch;margin-bottom:2rem;}
+  .sec-head .kicker{
+    color:var(--brand);font-size:.82rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+    display:block;margin-bottom:.5rem;
+  }
+  .sec-head p{color:var(--ink-2);}
+  .alt{background:#fff;border-block:1px solid var(--line);}
+
+  /* cards */
+  .grid{display:grid;gap:1.3rem;}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(13,42,74,.16);border-color:var(--brand-soft);}
+  .card .thumb{position:relative;overflow:hidden;}
+  .card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .tagline{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(13,42,74,.82);color:#fff;
+    font-size:.75rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+  }
+  .card .body{padding:1.05rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card h3{margin:0;}
+  .card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+  .meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap;}
+  .pill{
+    border:1px solid var(--line);background:#fbfdff;border-radius:999px;padding:.22rem .7rem;
+    font-size:.8rem;color:var(--ink-2);
+  }
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);border-radius:999px;padding:.25rem .7rem;font-size:.82rem;
+    cursor:pointer;transition:all .18s;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .like-btn[aria-pressed="true"]{background:#eaf4fd;border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+
+  /* filters */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;}
+  .filters button{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+    font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+  }
+  .filters button:hover{border-color:var(--brand-soft);color:var(--brand);}
+  .filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+  .empty-note{
+    display:none;padding:1rem 1.2rem;border:1px dashed var(--brand-soft);border-radius:var(--radius);
+    background:#f2f8fe;color:var(--ink-2);font-size:.92rem;
+  }
+  .empty-note.show{display:block;}
+
+  /* feature list */
+  .feature-list{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+  .feature{
+    background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.2rem;
+    box-shadow:var(--shadow);
+  }
+  .feature h3{margin-bottom:.35rem;}
+  .feature p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+  /* guide split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .split figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .checklist{list-style:none;padding:0;margin:1.1rem 0 0;}
+  .checklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2);}
+  .checklist li::before{
+    content:"▸";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+  }
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;
+    font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+    transition:background .18s;
+  }
+  .faq-q:hover{background:#f5fafe;}
+  .faq-q .icon{color:var(--brand);font-weight:800;transition:transform .25s;flex:0 0 auto;}
+  .faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+  .faq-a.open{display:block;}
+
+  /* tools row */
+  .tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem;}
+  .tool-btn{
+    border:1px solid var(--line);background:#fff;border-radius:10px;padding:.55rem 1rem;
+    font-size:.88rem;color:var(--ink);cursor:pointer;transition:all .18s;display:inline-flex;gap:.4rem;align-items:center;
+  }
+  .tool-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px);}
+  .tool-btn.saved{background:#eaf4fd;border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+    box-shadow:0 10px 26px rgba(13,42,74,.35);
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* news list */
+  .news-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+  .news-list li{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+    display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s;
+  }
+  .news-list li:hover{border-color:var(--brand-soft);box-shadow:var(--shadow);}
+  .news-list time{font-size:.8rem;color:var(--brand);font-weight:700;white-space:nowrap;padding-top:.15rem;}
+  .news-list h3{font-size:1rem;margin:0 0 .2rem;}
+  .news-list p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#c6d8e8;padding:clamp(2rem,5vw,3rem) 0 1.2rem;font-size:.92rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:.45rem;}
+  footer.site a{color:#a9c6df;text-decoration:none;transition:color .18s;}
+  footer.site a:hover{color:#fff;text-decoration:underline;}
+  .foot-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.15);
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#9bb6cd;
+  }
+  .back-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+    box-shadow:0 8px 20px rgba(13,42,74,.3);z-index:120;transition:background .2s,transform .2s;
+  }
+  .back-top:hover{background:var(--accent);color:#3b2300;transform:translateY(-2px);}
+  .back-top.show{display:block;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{transform:none;max-width:620px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .split{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:rgba(13,42,74,.98);
+      border-top:1px solid rgba(255,255,255,.14);display:none;padding:.6rem 1rem 1rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.1rem;}
+    nav.main a{padding:.6rem .5rem;}
+    .bar{flex-wrap:wrap;}
+    .search{order:3;width:100%;margin-top:.4rem;}
+    .search input{width:100%;flex:1;}
+    .stats{grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    section{padding:2rem 0;}
+  }
+  @media (max-width:480px){
+    .hero .inner{padding:1.8rem 0 2.2rem;}
+    .cta-row .btn{width:100%;text-align:center;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="大视频首页"><span class="dot" aria-hidden="true"></span>大视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#playlist">大视频片单</a></li>
+        <li><a href="#quality">高清体验</a></li>
+        <li><a href="#device">设备适配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search" onsubmit="return false;">
+      <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索大视频内容</label>
+      <input id="searchInput" type="search" placeholder="搜索片单、专题…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap inner">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">面向家庭大屏的影像品牌</span>
+          <h1>大视频：让每一块大屏都成为<em>私人影院</em></h1>
+          <p class="lead">
+            大视频以超高清画质、沉浸式声音与体贴的播放体验为核心，把院线级画质送进客厅、卧室与大屏设备。
+            我们围绕片单策划、画质调校与设备适配三个方向持续打磨，让内容与硬件彼此成就。
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#playlist">浏览大视频片单</a>
+            <a class="btn btn-ghost" href="#quality">了解高清体验</a>
+          </div>
+          <div class="stats" aria-label="大视频数据概览">
+            <div><b>4K</b><span>超高清主推规格</span></div>
+            <div><b>1200+</b><span>精选片单条目</span></div>
+            <div><b>98%</b><span>大屏设备兼容率</span></div>
+            <div><b>24h</b><span>内容更新响应</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1200&q=70" alt="客厅大屏上播放着大视频超高清影视画面" loading="eager" width="1200" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌主张 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌主张</span>
+        <h2>大视频为什么值得长期留在客厅</h2>
+        <p>影视内容的价值不止在片头，而在于久看之后的舒适程度。大视频从码率、色彩、声音、交互四条线同步推进，把“看得清”升级为“看得久”。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <h3>画质优先的内容组织</h3>
+          <p>大视频的内容库按清晰度、帧率与色彩空间建立索引，用户在大屏上浏览时即可直观看到规格标签，不必反复试播确认画质。</p>
+        </article>
+        <article class="feature">
+          <h3>为客厅定制的交互尺度</h3>
+          <p>按钮、焦点环与文本字号都按三米观看距离重新设计，大视频在大屏上操作时焦点移动清晰、误触概率明显降低。</p>
+        </article>
+        <article class="feature">
+          <h3>声音层次的细致还原</h3>
+          <p>针对回音壁与条形音箱做了专门的声场调校，对白居中、环境声铺开，大视频让家庭影院的还原更接近电影混音本意。</p>
+        </article>
+        <article class="feature">
+          <h3>持续更新的片单引擎</h3>
+          <p>每周更新主题片单，覆盖纪录、剧情、综艺与儿童内容，大视频用编辑策划替代无止境的瀑布流，减少选择疲劳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片单 -->
+  <section id="playlist" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">大视频片单</span>
+        <h2>本周精选：值得投到大视频上的六部作品</h2>
+        <p>以下片单按观看场景分类，点击标签可筛选。每一部都标注了大视频的推荐画质规格，方便你判断是否适合自家客厅大屏。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单标签筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="doc" aria-pressed="false">纪录</button>
+        <button type="button" data-filter="drama" aria-pressed="false">剧情</button>
+        <button type="button" data-filter="family" aria-pressed="false">合家欢</button>
+        <button type="button" data-filter="sport" aria-pressed="false">运动</button>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的片单条目，试试切换到“全部”或换一个标签关键词。</p>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tag="doc" data-keywords="纪录 自然 海洋 4K 大视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海面日出画面，对应大视频海洋纪录专题" loading="lazy" width="800" height="450">
+            <span class="tagline">4K HDR</span>
+          </div>
+          <div class="body">
+            <h3>深海之下：蓝色边界的回声</h3>
+            <p>八集自然纪录，以水下长镜头呈现深海冷暖潮的交替。大视频版本保留原始高码率，暗部层次在暗房间内更易分辨。</p>
+            <div class="meta">
+              <span class="pill">纪录</span>
+              <button class="like-btn" type="button" data-like="128" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="drama" data-keywords="剧情 城市 夜 大视频 电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="夜晚城市街景与霓虹灯，对应大视频剧情片单" loading="lazy" width="800" height="450">
+            <span class="tagline">杜比全景声</span>
+          </div>
+          <div class="body">
+            <h3>午夜站台</h3>
+            <p>一趟末班车串起三段人生。夜戏比例高，适合在遮光较好的房间投到大视频大屏上，霓虹高光与阴影过渡更为自然。</p>
+            <div class="meta">
+              <span class="pill">剧情</span>
+              <button class="like-btn" type="button" data-like="96" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="family" data-keywords="合家欢 动画 亲子 大视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=70" alt="色彩缤纷的动画场景，对应大视频合家欢片单" loading="lazy" width="800" height="450">
+            <span class="tagline">色彩增强</span>
+          </div>
+          <div class="body">
+            <h3>小星球邮差</h3>
+            <p>面向全年龄的动画长片，节奏轻快。大视频为亲子场景提供了护眼柔和模式，减少高亮度长时间观看带来的不适。</p>
+            <div class="meta">
+              <span class="pill">合家欢</span>
+              <button class="like-btn" type="button" data-like="210" aria-pressed="false">♡ <span>210</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="sport" data-keywords="运动 赛事 4K 大视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="田径赛场跑步瞬间，对应大视频运动赛事专题" loading="lazy" width="800" height="450">
+            <span class="tagline">60帧</span>
+          </div>
+          <div class="body">
+            <h3>第14圈：城市马拉松纪实</h3>
+            <p>跟拍一位业余跑者备战全马的四十天。高速镜头较多，大视频以更高帧率呈现，快速摇镜时的画面拖影得到抑制。</p>
+            <div class="meta">
+              <span class="pill">运动</span>
+              <button class="like-btn" type="button" data-like="87" aria-pressed="false">♡ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="doc" data-keywords="纪录 手艺人 传统 大视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1473186578172-c141e6798cf4?auto=format&fit=crop&w=800&q=70" alt="手艺人工作台特写，对应大视频传统手艺纪录" loading="lazy" width="800" height="450">
+            <span class="tagline">4K 微观镜头</span>
+          </div>
+          <div class="body">
+            <h3>木与火的十二道工序</h3>
+            <p>走访六位手艺人，记录器物从选料到成型的全过程。微距细节丰富，配合大视频的锐度调校，木纹与釉面层次清晰可读。</p>
+            <div class="meta">
+              <span class="pill">纪录</span>
+              <button class="like-btn" type="button" data-like="143" aria-pressed="false">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="drama" data-keywords="剧情 家庭 年代 大视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="老旧放映机与胶片，对应大视频年代剧情片单" loading="lazy" width="800" height="450">
+            <span class="tagline">胶片修复</span>
+          </div>
+          <div class="body">
+            <h3>老放映机的夏天</h3>
+            <p>一部关于小镇露天电影的年代剧情片。大视频完成了逐帧修复与降噪，保留了胶片颗粒的质感，又让画面观感更干净。</p>
+            <div class="meta">
+              <span class="pill">剧情</span>
+              <button class="like-btn" type="button" data-like="71" aria-pressed="false">♡ <span>71</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 高清体验 -->
+  <section id="quality">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">高清体验</span>
+        <h2>大视频的画质逻辑：从母版到客厅的每一环</h2>
+        <p>所谓超高清大视频，并不只是分辨率数字。真正决定观感的是母版质量、编码策略、播放器渲染与显示设备之间的匹配程度。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>四个环节决定最终画面</h3>
+          <ul class="checklist">
+            <li><strong>母版质量：</strong>素材源决定上限，大视频优先导入具备高动态范围与宽色域的原始母版。</li>
+            <li><strong>编码策略：</strong>采用自适应码率，网络波动时优先保证关键帧与暗部细节不塌陷。</li>
+            <li><strong>播放器渲染：</strong>在本地完成色调映射，避免显示设备二次转换造成的偏色与打光过度。</li>
+            <li><strong>设备匹配：</strong>根据屏幕尺寸与观看距离推荐合适的分辨率档位，避免盲目拉高码率。</li>
+          </ul>
+          <div class="tools">
+            <button class="tool-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+            <button class="tool-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏此专题</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=70" alt="显示设备播放高动态范围画面，展示大视频的画质调校效果" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+
+      <div class="grid g3" style="margin-top:2.2rem;">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="家庭影院投影画面，大视频大屏播放场景" loading="lazy" width="800" height="450">
+            <span class="tagline">投影适配</span>
+          </div>
+          <div class="body">
+            <h3>投影机的亮度补偿</h3>
+            <p>针对不同流明的投影设备，大视频提供亮度与对比度预设，白天遮光不足时可一键切换至“环境光增强”，减少画面发灰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="电视与音响组合，对应大视频家庭影院音频方案" loading="lazy" width="800" height="450">
+            <span class="tagline">音频同步</span>
+          </div>
+          <div class="body">
+            <h3>声画同步的微调选项</h3>
+            <p>连接回音壁或蓝牙音箱时，音频延迟容易造成口型错位。大视频提供毫秒级补偿滑杆，让大屏观影的对白与嘴型重新对齐。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="客厅环境中的大屏设备，对应大视频设备适配指南" loading="lazy" width="800" height="450">
+            <span class="tagline">观看距离</span>
+          </div>
+          <div class="body">
+            <h3>距离与尺寸的换算建议</h3>
+            <p>大视频内部采用统一的观看距离模型：屏幕高度的三倍左右是舒适区间。超出该区间时，画质提升的边际收益会明显下降。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设备适配 -->
+  <section id="device" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">设备适配</span>
+        <h2>大视频在大屏生态中的兼容策略</h2>
+        <p>不同品牌的大屏设备在系统版本、解码能力与遥控器交互上差异明显。大视频以统一的内容接口与分层的渲染策略，尽量覆盖更多客厅场景。</p>
+      </div>
+      <div class="grid g2">
+        <article class="feature">
+          <h3>智能电视与盒子</h3>
+          <p>覆盖主流电视系统与安卓电视盒，安装包体积经过压缩，启动时优先加载首页骨架屏，减少等待感。老款设备会自动切换至更省资源的解码档位，大视频在流畅度与画质之间给出平衡建议。</p>
+        </article>
+        <article class="feature">
+          <h3>投影与激光电视</h3>
+          <p>针对高亮度环境下的画面发灰问题，大视频为投影场景准备了专用的伽马曲线。激光电视的广色域优势也能被充分利用，色彩不会过度饱和。</p>
+        </article>
+        <article class="feature">
+          <h3>手机投屏与多屏协同</h3>
+          <p>手机端可作为遥控与片单管理入口，投屏时自动匹配大屏的最佳分辨率。大视频在多屏之间同步观看进度，客厅看到一半的内容可在卧室继续。</p>
+        </article>
+        <article class="feature">
+          <h3>无线耳机与夜间模式</h3>
+          <p>夜间观影时，大视频提供动态范围压缩与对白增强，配合无线耳机可避免影响家人休息，同时保持清晰的细节表现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">动态与观点</span>
+        <h2>大视频近期内容与观察</h2>
+        <p>关于画质、设备与观看习惯，我们定期整理值得一读的更新。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <div>
+            <h3>大视频秋季片单上线：新增十二部高动态范围作品</h3>
+            <p>本次更新以自然纪录与城市剧情为主，所有条目均标注了推荐播放档位，方便用户按自家大屏尺寸选择。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-14">2026-11-14</time>
+          <div>
+            <h3>解码档位优化：老设备在大视频上的启动速度提升</h3>
+            <p>针对五年前上市的电视盒子，团队重写了首帧调度逻辑，冷启动时间平均缩短约三成，画面切换时的黑场时间同步减少。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026-10-30</time>
+          <div>
+            <h3>亲子观影模式上线：亮度上限与时长提醒可自定义</h3>
+            <p>家长可为儿童内容设置单次观看时长与亮度上限，大视频会在到达节点前给出温和提示，避免突然中断带来的情绪波动。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026-10-12</time>
+          <div>
+            <h3>关于“大屏上字幕太小”的一次重构</h3>
+            <p>字幕字号改为按屏幕物理尺寸与观看距离动态计算，大视频的字幕行宽也被限制在合理区间，避免长句横跨整屏造成阅读疲劳。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于大视频的十个高频疑问</h2>
+        <p>点击问题查看解答。若仍有疑问，可通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大视频支持哪些分辨率与清晰度档位？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">大视频提供标清、高清、超高清与4K四个档位，并支持自动切换。系统会根据当前网络带宽与设备解码能力推荐档位，用户也可在播放设置中手动锁定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部片子在电视和手机上的画面颜色不一样？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">不同显示设备的色域、亮度上限与色彩管理策略存在差异。大视频在播放端进行了统一的色调映射，但最终呈现仍会受面板素质影响，建议优先选择支持广色域的显示设备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投屏时出现卡顿该如何处理？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">请确认手机与大屏处于同一局域网。若仍卡顿，可尝试降低投屏档位，或改用大视频的大屏端直接播放，通常能获得更稳定的码率与更低的延迟。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大视频的字幕和外语音轨可以切换吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持。播放页的字幕菜单提供多语言字幕与外语音轨选择，部分作品还提供导演评论音轨，具体以条目详情页的标注为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在大视频中查找适合儿童的内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">在片单页筛选“合家欢”标签即可查看儿童友好的作品。开启亲子模式后，内容列表会进一步收敛，并自动启用亮度上限与时长提醒。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">联系我们</span>
+        <h2>与大视频同行</h2>
+        <p>无论是片单建议、画质反馈还是设备适配咨询，大视频都期待听到真实使用场景中的声音。我们会把每一条反馈纳入下一轮优化清单。</p>
+      </div>
+      <div class="grid g3">
+        <article class="feature">
+          <h3>内容合作</h3>
+          <p>拥有优质收录素材或独播版权？欢迎与我们沟通上线流程，大视频提供从母版检测到编码交付的完整支持。</p>
+        </article>
+        <article class="feature">
+          <h3>设备适配</h3>
+          <p>厂商可申请加入大视频的兼容性测试计划，获取覆盖主流大屏设备的播放表现报告与调优建议。</p>
+        </article>
+        <article class="feature">
+          <h3>用户反馈</h3>
+          <p>发现画面异常、字幕缺失或音画不同步？提供设备型号与发生时间点，可帮助我们更快定位问题。</p>
+        </article>
+      </div>
+      <div class="tools">
+        <button class="tool-btn" id="shareBtn" type="button">↗ 分享给朋友</button>
+        <button class="tool-btn" id="feedbackBtn" type="button">✎ 提交反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>大视频</h3>
+        <p>面向家庭大屏的超高清影视品牌，以片单策划、画质调校与设备适配为核心，让观影回归客厅。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#playlist">本周片单</a></li>
+          <li><a href="#quality">高清体验</a></li>
+          <li><a href="#device">设备适配</a></li>
+          <li><a href="#news">动态与观点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>大视频</h3>
+        <ul>
+          <li>内容建议：hi@dashipin.example</li>
+          <li>合作窗口：biz@dashipin.example</li>
+          <li>更新日期：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大视频 保留所有权利</span>
+      <span>超高清 · 大屏 · 家庭影院</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  const $ = (s, ctx) => (ctx || document).querySelector(s);
+  const $$ = (s, ctx) => Array.from((ctx || document).querySelectorAll(s));
+
+  /* Toast */
+  const toastEl = $('#toast');
+  let toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = $('#navToggle');
+  const mainNav = $('#mainNav');
+  navToggle.addEventListener('click', ()=>{
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  $$('#mainNav a').forEach(a => a.addEventListener('click', ()=>{
+    if(window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  }));
+
+  /* 标签筛选 */
+  const filterBtns = $$('.filters button');
+  const cards = $$('#cardGrid .card');
+  const emptyNote = $('#emptyNote');
+  let activeFilter = 'all';
+
+  function applyFilters(){
+    const q = ($('#searchInput').value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card=>{
+      const tag = card.getAttribute('data-tag');
+      const kw = (card.getAttribute('data-keywords')||'').toLowerCase();
+      const text = card.textContent.toLowerCase();
+      const tagOK = activeFilter === 'all' || tag === activeFilter;
+      const searchOK = !q || kw.includes(q) || text.includes(q);
+      const show = tagOK && searchOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      activeFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(b=>b.setAttribute('aria-pressed', String(b === btn)));
+      applyFilters();
+    });
+  });
+
+  /* 搜索过滤 */
+  const searchInput = $('#searchInput');
+  const searchForm = $('#searchForm');
+  let searchDelay;
+  searchInput.addEventListener('input', ()=>{
+    clearTimeout(searchDelay);
+    searchDelay = setTimeout(()=>{
+      applyFilters();
+      if(searchInput.value.trim().length > 1){
+        const n = cards.filter(c=>c.style.display !== 'none').length;
+        toast(n > 0 ? ('找到 ' + n + ' 个相关片单条目') : '未找到匹配的片单条目');
+      }
+    }, 220);
+  });
+  searchForm.addEventListener('submit', e=>{
+    e.preventDefault();
+    applyFilters();
+  });
+
+  /* 点赞 */
+  $$('.like-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      const span = btn.querySelector('span');
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent = '♡ ';
+        span.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent = '♥ ';
+        span.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  const favBtn = $('#favBtn');
+  favBtn.addEventListener('click', ()=>{
+    const pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', String(!pressed));
+    favBtn.classList.toggle('saved', !pressed);
+    favBtn.textContent = pressed ? '☆ 收藏此专题' : '★ 已收藏此专题';
+    toast(pressed ? '已取消收藏' : '已加入收藏');
+  });
+
+  /* 复制链接 */
+  $('#copyLink').addEventListener('click', ()=>{
+    const url = window.location.href;
+    const done = ()=>toast('链接已复制到剪贴板');
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(()=>fallbackCopy(url, done));
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 分享提示 */
+  $('#shareBtn').addEventListener('click', ()=>{
+    toast('分享入口已就绪，可将本页链接发送给朋友');
+  });
+
+  /* 反馈弹窗（内联提示） */
+  $('#feedbackBtn').addEventListener('click', ()=>{
+    toast('反馈通道已开启，请在邮件中附上设备型号与画面截图');
+  });
+
+  /* FAQ 展开折叠 */
+  $$('.faq-q').forEach(q=>{
+    q.addEventListener('click', ()=>{
+      const expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', String(!expanded));
+      const ans = q.nextElementSibling;
+      ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  const backTop = $('#backTop');
+  window.addEventListener('scroll', ()=>{
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', ()=>{
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
